@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "85190d4f-72f0-4db0-bf5f-b5616bd9115c",
+      "name": "amjath",
+      "email": "amjathak2005@gmail.com",
+      "passwordHash": "$2a$12$OVTNNjzQjlmFfOBVzic1Wu/.50tUDjSp8Y4VzJUfK8Fiij4vbUdZi",
+      "createdAt": "2026-07-07T02:18:52.738Z"
+    }
+  ],
+  "vaults": {
+    "85190d4f-72f0-4db0-bf5f-b5616bd9115c": [
+      {
+        "id": "66b0218b-2594-4548-9e34-e0c5dc45dfbc",
+        "title": "github",
+        "username": "amjath",
+        "password": "Github-Amjath!UVw8yPrk843",
+        "url": "https://github.com/dashboard",
+        "notes": "Github-Amjath!UVw8yPrk843",
+        "category": "Login",
+        "updatedAt": "2026-07-07T02:38:58.117Z"
+      }
+    ]
+  }
+}
